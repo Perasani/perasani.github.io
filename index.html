@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harsha Perasani | Senior Full Stack & Data Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0f172a;
+  --card: #020617;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+}
+
+.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 30px;
+}
+
+.toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  background: var(--card);
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  min-height: 100vh;
+}
+
+.hero img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  box-shadow: 0 0 40px rgba(56,189,248,0.6);
+  object-fit: cover;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.stat {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 140px;
+}
+
+.stat h3 {
+  font-size: 2rem;
+  margin: 0;
+  color: var(--accent);
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+.skill {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.bar {
+  background: #1e293b;
+  height: 8px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 14px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleTheme()">🌗 Toggle</div>
+
+<div class="container hero">
+  <img src="profile.jpg" alt="Harsha Perasani">
+  <div>
+    <h1>Harsha Perasani</h1>
+    <h2>Senior Full Stack & Data Engineer</h2>
+    <p>Cloud • Microservices • Databricks • Real-Time Systems</p>
+
+    <p>
+      <a href="https://github.com/Perasani" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/vardhan-perasani/" target="_blank">LinkedIn</a> |
+      <a href="resume.pdf" target="_blank">Resume</a>
+    </p>
+
+    <div class="stats">
+      <div class="stat"><h3>4+</h3><p>Years</p></div>
+      <div class="stat"><h3>500GB+</h3><p>Daily Data</p></div>
+      <div class="stat"><h3>99.9%</h3><p>Uptime</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Core Skills</h2>
+  <div class="skills">
+    <div class="skill">Backend & APIs<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+    <div class="skill">Frontend<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+    <div class="skill">Cloud & DevOps<div class="bar"><div class="fill" style="width:88%"></div></div></div>
+    <div class="skill">Data & ML<div class="bar"><div class="fill" style="width:92%"></div></div></div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">Real-Time Data Pipelines<br>Kafka • Spark • Databricks</div>
+    <div class="card">ML Lakehouse Platform<br>MLflow • Delta Lake</div>
+    <div class="card">Microservices Backend<br>Java • Spring Boot • AWS</div>
+  </div>
+</div>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle('light');
+}
+</script>
+
+</body>
+</html>
